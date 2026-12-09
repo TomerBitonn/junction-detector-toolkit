@@ -1,0 +1,55 @@
+# Python bytecode and tool caches
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.pytype/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+.nox/
+
+# Local virtual environments and environment variables
+.venv/
+venv/
+env/
+ENV/
+.env
+.env.*
+!.env.example
+!.env.sample
+!.env.template
+
+# Build and installation artifacts
+build/
+dist/
+*.egg-info/
+.eggs/
+*.egg
+*.whl
+node_modules/
+
+# Local input data and generated reports
+/data/
+/output/
+Report_*.csv
+File*_Report_*.csv
+*_sorted.csv
+*_event_mapping.csv
+*_pairings.csv
+*_pairings_log_times.csv
+*_detector_gaps.csv
+*_pairings.xlsx
+*_detector_gaps.xlsx
+gap_distributions.xlsx
+*_hourly_pairings.html
+
+# Temporary files, Office lock files, and logs
+~$*.xls*
+*.tmp
+*.log
+Thumbs.db
+Desktop.ini
+.DS_Store

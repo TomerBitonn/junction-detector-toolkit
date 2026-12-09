@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "rl-calibration"
+version = "0.1.0"
+description = "Extract RL junction plans and pair detector events"
+requires-python = ">=3.10"
+dependencies = ["pdfplumber>=0.11,<1", "XlsxWriter>=3,<4"]
+
+[project.scripts]
+rl-calibrate-stage1 = "stage1:main"
+
+[tool.setuptools]
+py-modules = ["pdf_plan", "pairing", "stage1", "xlsx_report"]
